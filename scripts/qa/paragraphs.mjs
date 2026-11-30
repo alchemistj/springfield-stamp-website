@@ -60,6 +60,19 @@ const REPLACED = new Set([
   "At Springfield Stamp, we don't just sell products, we build relationships. Our friendly and knowledgeable team is dedicated to providing exceptional customer service. We'll take the time to understand your needs, answer your questions, and offer expert suggestions to ensure you get the perfect product for your specific requirements.",
   "Find the Perfect name tag for Your Unique Needs",
   "We offer a wide variety of magnetic name tags to meet your specific business needs, including:",
+  // 2026-11-25 client note: body copy uses the full business name, and the Signs row was rewritten.
+  "The customer service at Springfield Stamp is top-notch. They listened carefully to my needs and offered suggestions I hadn't even thought of. My desk name plates look amazing!",
+  "Springfield Stamp has been a family-owned and operated business for over 50 years. Now in the hands of Adam and Bri, the founder's nephew and niece-in-law, we carry on the tradition of exceptional quality, personalized service, and fast turnaround times. We're passionate about helping our customers make a lasting impression, and we're dedicated to providing the best possible experience every step of the way.",
+  "Howdy from Springfield Stamp, your one-stop shop for custom rubber stamps, personalized stamps, and all things that help you make a lasting impression! Whether you're a bustling bakery needing custom logo stamps for your packaging or a freelance artist adding a unique touch with art stamps, we've got the perfect tool for your small business.",
+  "Here's why you should choose Springfield Stamp for your custom stamp needs:",
+  "Don't settle for ordinary when you can have extraordinary with Springfield Stamp - where quality meets creativity, and every impression counts!",
+  "Make your mark with Springfield Stamp",
+  "Howdy from Springfield Stamp, your friendly neighborhood experts in making names stick - literally!",
+  "At Springfield Stamp, we're passionate about helping businesses connect with their customers and employees. That's why we offer a variety of other products to enhance your professional image, including:",
+  "Why Choose Springfield Stamp?",
+  "In a world of online anonymity, we value the power of personal connection and small-town service. Here's why you should choose Springfield Stamp for your custom name tag needs:",
+  "Adam's uncle, John Arnold, started Springfield Stamp, beginning a long tradition of customer service and attention to detail.",
+  "Long time admirers of John's conscientious and meticulous approach to Springfield Stamp, we agreed to continue the legacy.",
 ]);
 const CHROME = [
   process.env.CHROME,
@@ -81,8 +94,10 @@ function collect({ maxLines, withReviews, minChars }) {
     .replace(/\b60 years\b/g, "50 years")
     .replace(/\bavaailable\b/g, "available")
     .replace("wide variety of custom stamps to meet your specific business needs", "wide variety of magnetic name tags to meet your specific business needs")
-    // The rebuild draws the phone emoji in its own span, so the space after it is not in the text node.
-    .replace(/([\u{1F300}-\u{1FAFF}])(?=\S)/gu, "$1 ");
+    // 2026-11-20: phone emoji removed (audit L7); words unchanged. Strip it, then the space it left.
+    .replace(/\p{Extended_Pictographic}/gu, "")
+    .replace(/\s+/g, " ")
+    .trim();
   const out = [];
   for (const p of document.querySelectorAll("p")) {
     if (p.closest(SKIP)) continue;

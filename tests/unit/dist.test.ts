@@ -108,10 +108,10 @@ describe("build output", () => {
     for (const n of needles) expect(text, n.slice(0, 40)).toContain(norm(n));
     expect(text).toContain("High-quality stamps, name tags, signs & awards. Fast turnaround, friendly service.");
     const headings = [...readText(pageFile("/")).matchAll(/<h3[^>]*class="[^"]*row-title[^"]*"[^>]*>([\s\S]*?)<\/h3>/g)].map((m) => decode(m[1]!.replace(/<[^>]+>/g, "")).trim());
-    expect(headings).toEqual(["Custom Stamps", "Name Tags", "Signs", "Name Plates", "Awards & Plaques", "Notary Stamps & Embossers"]);
+    expect(headings).toEqual(["Custom Stamps", "Name Tags", "Signs & More", "Name Plates", "Awards & Plaques", "Notary Stamps & Embossers"]);
     for (const gone of ["Self-Inking Stamps", "Address Stamps", "Desk Name Plates", "Acrylic Awards"]) expect(text).not.toContain(gone);
     expect(text).not.toContain("Signs photo coming soon");
-    const signsRow = readText(pageFile("/")).match(/<article[^>]*>(?:(?!<\/article>)[\s\S])*?<h3[^>]*row-title[^>]*>Signs<\/h3>[\s\S]*?<\/article>/);
+    const signsRow = readText(pageFile("/")).match(/<article[^>]*>(?:(?!<\/article>)[\s\S])*?<h3[^>]*row-title[^>]*>Signs &amp; More<\/h3>[\s\S]*?<\/article>/);
     expect(signsRow, "Signs row").not.toBeNull();
     expect(signsRow![0]).toContain("<img");
     expect(signsRow![0]).not.toMatch(/class="[^"]*\bph\b/);
