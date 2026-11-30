@@ -35,7 +35,7 @@ export const customStamps: {
   intro: [
     [
       "Howdy from ",
-      { strong: "Springfield Stamp" },
+      { strong: "Springfield Stamp & Engraving" },
       ", your one-stop shop for custom rubber stamps, personalized stamps, and all things that help you make a lasting impression!",
     ],
     [
@@ -130,7 +130,7 @@ export const customStamps: {
     cta: { label: `Call ${site.phone.display} to Get Started`, href: site.phone.tel },
   },
   why: {
-    title: "Why Choose Springfield Stamp?",
+    title: "Why Choose Springfield Stamp & Engraving?",
     intro: [
       "In a world of faceless online retailers, we believe in the power of ",
       { strong: "personal connection" },
@@ -138,7 +138,7 @@ export const customStamps: {
       { strong: "small-town values" },
       "….whether you are from Portland, Maine or Portland, Oregon!...",
     ],
-    lead: "Here's why you should choose Springfield Stamp for your custom stamp needs:",
+    lead: "Here's why you should choose Springfield Stamp & Engraving for your custom stamp needs:",
     items: [
       {
         icon: "detail",
@@ -163,8 +163,8 @@ export const customStamps: {
     ],
   },
   mark: {
-    title: "Make Your Mark with Springfield Stamp",
-    lead: "Don't settle for ordinary when you can have extraordinary with Springfield Stamp – where quality meets creativity, and every impression counts!",
+    title: "Make Your Mark with Springfield Stamp & Engraving",
+    lead: "Don't settle for ordinary when you can have extraordinary with Springfield Stamp & Engraving – where quality meets creativity, and every impression counts!",
     contactLabel: "Contact Our US-Based Team",
     contactBody: ": Do you have questions or need assistance with your order? Our friendly team is here to help!",
     callPrefix: "Call us at ",

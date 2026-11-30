@@ -24,6 +24,8 @@ interface Props {
   cutout?: boolean;
   /** Show the whole image width, anchored to the bottom of the cell. */
   banner?: boolean;
+  /** "contain" shows the whole photo. Leftover space uses the row grey. */
+  fit?: "cover" | "contain";
 }
 const {
   title,
@@ -37,10 +39,12 @@ const {
   objectPosition = "50% 50%",
   cutout = false,
   banner = false,
+  fit = "cover",
 } = Astro.props;
+const photoBg = tone === "card-alt" ? "var(--color-ss-card-alt)" : "var(--color-ss-card)";
 ---
 
-<article class:list={["row", { reverse, cutout, banner }]} style={`--obj:${objectPosition}`}>
+<article class:list={["row", { reverse, cutout, banner, "fit-contain": fit === "contain" && !banner }]} style={`--obj:${objectPosition};--photo-bg:${photoBg}`}>
   <div class="media">
     {
       image && (
@@ -127,10 +131,18 @@ const {
     width: auto;
     max-width: 100%;
   }
-  /* One homepage photo: the whole width, sitting on the bottom of a taller cell.
-     The band above matches the grey at the top of the picture. */
+  /* Whole photos (contain): leftover space is the row's own grey, with a hairline frame.
+     The stamp banner sits on the bottom of a taller cell. */
+  .fit-contain .media,
   .banner .media {
-    background: linear-gradient(90deg, #c1c1c1 0%, #ebebeb 50%, #d6d6d6 100%);
+    background: var(--photo-bg, var(--color-ss-card));
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    box-sizing: border-box;
+  }
+  .fit-contain .media :global(picture),
+  .fit-contain .media :global(img) {
+    object-fit: contain;
+    object-position: center;
   }
   .banner .media :global(picture),
   .banner .media :global(img) {

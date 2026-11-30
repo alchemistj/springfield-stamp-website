@@ -15,16 +15,16 @@ export const about: {
   h1: "Springfield Stamp",
   story: [
     ["We’ve been a family-owned business for over 50 years!"],
-    ["Adam’s uncle, John Arnold, started ", { strong: "Springfield Stamp" }, ", beginning a long tradition of customer service and attention to detail."],
+    ["Adam’s uncle, John Arnold, started ", { strong: "Springfield Stamp & Engraving" }, ", beginning a long tradition of customer service and attention to detail."],
     [
       "While he loves his customers and work, after half a century of hard work, it was time for John to spend a little less time at the shop and a little more time getting work done around his house. So he approached us (Adam and Bri) about taking over the business. (Although you can still find him puttering around the shop answering all of the challenging questions!)",
     ],
-    ["Long time admirers of John’s conscientious and meticulous approach to ", { strong: "Springfield Stamp" }, ", we agreed to continue the legacy."],
+    ["Long time admirers of John’s conscientious and meticulous approach to ", { strong: "Springfield Stamp & Engraving" }, ", we agreed to continue the legacy."],
     ["Combining John’s years of experience with new ideas and technology, we focus on premium quality products and top-notch customer service."],
   ],
   storyMobile: [
     "Howdy from ",
-    { strong: "Springfield Stamp" },
+    { strong: "Springfield Stamp & Engraving" },
     ", your one-stop shop for custom rubber stamps, personalized stamps, and all things that help you make a lasting impression! Whether you're a bustling bakery needing ",
     { strong: "custom logo stamps" },
     " for your packaging or a freelance artist adding a unique touch with ",
@@ -32,7 +32,7 @@ export const about: {
     ", we've got the perfect tool for your small business.",
   ],
   why: {
-    title: "Why Choose Springfield Stamp?",
+    title: "Why Choose Springfield Stamp & Engraving?",
     paragraphs: [
       ["We’re legendary for our ", { strong: "turnaround time" }, "."],
       ["It sounds like bragging, I know, but the fact is, it’s a bit of an obsession."],

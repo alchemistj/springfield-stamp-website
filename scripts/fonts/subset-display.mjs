@@ -24,7 +24,7 @@ const displayText = [
   // About: kicker and h1 are uppercased; the why title and the closing word "PERFECT" are not.
   "ABOUT",
   "SPRINGFIELD STAMP",
-  "Why Choose Springfield Stamp?",
+  "Why Choose Springfield Stamp & Engraving?",
   "PERFECT",
   // Contact: h1, the reach line (uppercased, including the NAP number), and the form heading.
   "CONTACT US",
@@ -34,8 +34,8 @@ const displayText = [
   // Custom stamps: brand and section titles and the call heading are uppercased.
   "FIND THE PERFECT STAMP FOR YOUR UNIQUE NEEDS",
   "READY TO CREATE YOUR OWN CUSTOM STAMP?",
-  "WHY CHOOSE SPRINGFIELD STAMP?",
-  "MAKE YOUR MARK WITH SPRINGFIELD STAMP",
+  "WHY CHOOSE SPRINGFIELD STAMP & ENGRAVING?",
+  "MAKE YOUR MARK WITH SPRINGFIELD STAMP & ENGRAVING",
   "GIVE US A CALL TODAY",
   // Magnetic name tags: brand and call heading are uppercased; section titles keep their case.
   "GIVE US A CALL TODAY TO GET STARTED!",

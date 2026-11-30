@@ -37,7 +37,7 @@ export const magneticNameTags: {
   intro: {
     hello: [
       "Howdy from",
-      { strong: " Springfield Stamp," },
+      { strong: " Springfield Stamp & Engraving," },
       " your friendly neighborhood experts in making names stick\u00a0— literally!",
     ],
     pride: [
@@ -164,7 +164,7 @@ export const magneticNameTags: {
     title: "More Than Just Name Tags: Building Connection",
     body: [
       [
-        "At Springfield Stamp, we're passionate about helping businesses ",
+        "At Springfield Stamp & Engraving, we're passionate about helping businesses ",
         { strong: "connect with their customers and employees" },
         ".",
       ],
@@ -177,14 +177,14 @@ export const magneticNameTags: {
     ],
   },
   why: {
-    title: "Why Choose Springfield Stamp?",
+    title: "Why Choose Springfield Stamp & Engraving?",
     lead: [
       "In a world of online anonymity, we value the power of ",
       { strong: "personal connection" },
       " and ",
       { strong: "small-town service" },
       ". Here's why you should choose ",
-      { strong: "Springfield Stamp" },
+      { strong: "Springfield Stamp & Engraving" },
       " for your custom name tag needs:",
     ],
     items: [

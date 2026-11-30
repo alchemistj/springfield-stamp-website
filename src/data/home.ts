@@ -81,13 +81,19 @@ export const home: {
         cta: { label: "See Magnetic Name Tags", href: "/magnetic-name-tags/" },
       },
       {
-        title: "Signs",
+        title: "Signs & More",
         body: [
-          ["Custom metal and plastic signs, engraved or printed in the size you need."],
-          ["We can engrave or print your artwork, logos, and designs on room signs, max occupancy signs, ADA-compliant signs with braille, memorial signs, electrical tags, and parking lot signs, with standoff mounting available."],
+          [
+            "Keep your space clear and professional with ",
+            { strong: "custom metal and plastic signs" },
+            ". Each one is engraved or UV printed with your artwork, logos, and designs.",
+          ],
+          ["Choose from room signs, max occupancy signs, ADA-compliant signs with braille, memorial signs, electrical tags, and parking lot signs."],
+          ["Add standoff mounting for a clean, polished look that helps people find their way."],
         ],
         image: "signs",
         imageAlt: "Engraved signs including an EXIT sign, Smoke Free Building plate and a frosted office sign on standoffs",
+        fit: "contain",
       },
       {
         title: "Name Plates",
@@ -109,6 +115,7 @@ export const home: {
         ],
         image: "awardsPlaques",
         imageAlt: "Wood plaques with engraved metal plates and glass and crystal awards",
+        fit: "contain",
       },
       {
         title: "Notary Stamps & Embossers",
@@ -135,7 +142,7 @@ export const home: {
       },
       {
         quote:
-          "The customer service at Springfield Stamp is top-notch. They listened carefully to my needs and offered suggestions I hadn't even thought of. My desk name plates look amazing!",
+          "The customer service at Springfield Stamp & Engraving is top-notch. They listened carefully to my needs and offered suggestions I hadn't even thought of. My desk name plates look amazing!",
         name: "John D.",
         role: "Marketing Manager",
       },
@@ -199,7 +206,7 @@ export const home: {
   about: {
     title: "About Us",
     body: [
-      ["Springfield Stamp has been a family-owned and operated business for ", { strong: "over 50 years" }, "."],
+      ["Springfield Stamp & Engraving has been a family-owned and operated business for ", { strong: "over 50 years" }, "."],
       ["Now in the hands of Adam and Bri, the founder's nephew and niece-in-law, we carry on the tradition of exceptional quality, personalized service, and fast turnaround times."],
       ["We're passionate about helping our customers make a lasting impression, and we're dedicated to providing the best possible experience every step of the way."],
     ],

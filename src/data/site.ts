@@ -58,7 +58,7 @@ export const headerNav = [
 export const stickyBar = {
   callLabel: "Call Now",
   emailLabel: "Email Us",
-  regionLabel: "Call or email Springfield Stamp",
+  regionLabel: "Call or email Springfield Stamp & Engraving",
 } as const;
 
 export const footer = {

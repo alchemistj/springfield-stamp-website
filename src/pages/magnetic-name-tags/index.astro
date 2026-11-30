@@ -472,7 +472,9 @@ const whyIcons = { quality: stampGrey, speed: turnaround, touch: csGrey, communi
       display: flow-root;
     }
     .mag-pg :global(.section-title) {
-      /* 24px lets "Building Connection", "Springfield Stamp?" and "they deserve?" share a line. */
+      /* 24px. At 390 "Why Choose Springfield Stamp & Engraving?" wraps as
+         Why Choose / Springfield Stamp / & Engraving?, with no word alone.
+         "Building Connection" and "they deserve?" stay with a neighbor. */
       font-size: 24px;
     }
     .mag-pg :global(.why-sec .section-title) {
